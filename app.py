@@ -66,7 +66,5 @@ def health():
 
 if __name__ == "__main__":
     app.run(host="0.0.0.0", port=8080, debug=True)
-@app.route('/')
-def index():
-    return "CI/CD部署成功! Flask App v1.0 | Python 版本\n姓名：陈权\n学号：24406643"
+
 
