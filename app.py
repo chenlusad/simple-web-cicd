@@ -33,16 +33,18 @@ HTML = """<!DOCTYPE html>
     </style>
 </head>
 <body>
-    <div class="card">
-        <h1>🚀 CI/CD 部署成功！</h1>
-        <p class="version">Flask App v1.0 | Python {{ python_version }}</p>
-        <div class="status">✅ 服务运行正常</div>
-        <div class="info">
-            <p><span>容器 ID：</span>{{ hostname }}</p>
-            <p><span>部署时间：</span>{{ deploy_time }}</p>
-            <p><span>环境：</span>{{ environment }}</p>
-        </div>
+<div class="card">
+    <h1>🚀 CI/CD 部署成功！</h1>
+    <!-- 新增姓名学号 -->
+    <p style="font-size:18px; font-weight:bold;">姓名：陈权  学号：2440664337</p>
+    <p class="version">Flask App v1.0 | Python {{ python_version }}</p>
+    <div class="status">🟢 服务运行正常</div>
+    <div class="info">
+        <p><span>容器 ID：</span>{{ hostname }}</p>
+        <p><span>部署时间：</span>{{ deploy_time }}</p>
+        <p><span>环境：</span>{{ environment }}</p>
     </div>
+</div>
 </body>
 </html>"""
 
